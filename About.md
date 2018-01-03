@@ -9,4 +9,4 @@
 ## SNS / 社交网络
 
 * GitHub：[@ziven27](https://github.com/ziven27)
-* 官网：[ziven27.com](http://www.ziven27.com/)
+* 官网：[ziven27.cn](http://www.ziven27.cn/)
